@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <p class="eyebrow">REGISTRATION PORTAL</p>
+      <h1>Online Registration System</h1>
+      <p class="subtitle">Complete the form to create a registration record.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Registration Form</h2>
+      <form id="registrationForm">
+        <div class="form-grid">
+          <label>Full Name
+            <input id="fullName" type="text" placeholder="Enter your full name" required maxlength="80">
+          </label>
+          <label>Email Address
+            <input id="email" type="email" placeholder="name@example.com" required maxlength="120">
+          </label>
+          <label>Contact Number
+            <input id="contact" type="tel" placeholder="e.g. 09123456789" required maxlength="15">
+          </label>
+          <label>Username
+            <input id="username" type="text" placeholder="Choose a username" required minlength="4" maxlength="30">
+          </label>
+          <label class="full-width">Password
+            <input id="password" type="password" placeholder="At least 8 characters" required minlength="8" maxlength="100">
+          </label>
+        </div>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+        <button type="submit">Register Now</button>
+      </form>
+    </section>
+
+    <section class="panel records-panel">
+      <div class="records-heading">
+        <div>
+          <h2>Registered Users</h2>
+          <p class="subtitle">Records saved in this browser.</p>
+        </div>
+        <span id="recordCount" class="count">0 records</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Registration ID</th><th>Full Name</th><th>Email</th><th>Contact</th><th>Username</th><th>Date Registered</th></tr>
+          </thead>
+          <tbody id="recordsBody">
+            <tr><td colspan="6" class="empty">No registrations yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Online Registration System · JavaScript Implementation</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

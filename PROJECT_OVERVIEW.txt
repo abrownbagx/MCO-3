@@ -1,0 +1,20 @@
+ONLINE REGISTRATION SYSTEM - TWO LANGUAGE IMPLEMENTATIONS
+
+This project contains two separate implementations of the same selected system:
+1. JavaScript_Online_Registration - browser-based system using HTML, CSS, and JavaScript.
+2. Java_Online_Registration - desktop GUI system using Java Swing.
+
+COMMON FUNCTIONALITIES
+- Five input fields: Full Name, Email Address, Contact Number, Username, Password
+- Input validation
+- Duplicate email and username prevention
+- Automatic registration ID generation
+- Display of registered users
+- Password hashing rather than plain-text password storage
+
+DATA STORAGE
+- JavaScript: browser localStorage
+- Java: registrations.txt in the application's working directory
+
+SCOPE
+Both are local demonstration systems. They do not use a shared server or online database.
